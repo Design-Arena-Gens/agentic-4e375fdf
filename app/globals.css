@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(255, 117, 160, 0.2), transparent 35%),
+    radial-gradient(circle at 20% 80%, rgba(199, 242, 216, 0.18), transparent 42%),
+    #0f0b11;
+}
+
+.zebra-bg {
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(255, 255, 255, 0.06) 25%, transparent 25%),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.06) 25%, transparent 25%),
+    linear-gradient(315deg, rgba(255, 255, 255, 0.06) 25%, #16111a 25%);
+  background-size: 40px 40px;
+  background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 15% 20%, rgba(255, 138, 128, 0.35), transparent 50%),
+    radial-gradient(circle at 70% 30%, rgba(59, 76, 202, 0.32), transparent 55%),
+    radial-gradient(circle at 50% 80%, rgba(255, 117, 160, 0.25), transparent 60%),
+    rgba(22, 17, 26, 1);
+}
